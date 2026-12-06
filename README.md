@@ -27,7 +27,6 @@ Projects from my **M.S. in Business Analytics and Project Management (MSBAPM)** 
 | Project | Dataset | What I did |
 |---|---|---|
 | [Poverty Classifier — Neural Network](03-deep-learning/calenviroscreen-poverty-nn-classifier.ipynb) | CalEnviroScreen 4.0 (California census tracts) | Built a Keras neural network to flag high-poverty tracts from environmental and health indicators; 86.9% test accuracy vs. a 54% baseline |
-
 | [Neural Network Parameters + Energy Regression](03-deep-learning/nn-parameter-math-energy-regression.ipynb) | Hourly CT weather and electricity demand | Calculated every layer's weights and biases by hand, then built a Keras regression network to predict demand (train and test R² ≈ 0.76) |
 | [Soccer vs. American Football — ConvNet](03-deep-learning/soccer-vs-football-convnet-classifier.ipynb) | Images I scraped with Bing (223 photos) | Built the image dataset myself (de-duplication, quality checks, filtering), trained a ConvNet with early stopping, and found a bias toward "soccer" in the confusion matrix (80.6% test accuracy) |
 
